@@ -128,7 +128,7 @@ experiences:
     company: iIDEAS, HK
     details: |
       Start-up medical technology company developing minimally invasive endoscopic bariatric surgery for diabetes.
-        - Managed human clinical trials for an endoscopic procedure for the treatment of diabetes.
+        - Oversaw two company-funded investigator-initiated trials for an endoscopic bariatric procedure for T2DM and obesity, managing CRO performance and a combined budget of ~$1M USD across two single-site studies
         - Liaised with the FDA for investigational device exemption (IDE), good laboratory practice (GLP) animal studies, and 510(k) approval for medical devices.
   - role: Postdoctoral Fellow
     # time: 2021 - Present
@@ -137,10 +137,11 @@ experiences:
     details: |
       [Peng Shi lab](https://scholars.cityu.edu.hk/en/persons/pengshi). Worked jointly between COCHE and the City University HK Department of Biomedical 
       Engineering.
-        - Engineered a RNA origami method to selectvely express pore proteins in cancer cells to enhance doxorubicin therapy.
+        - Developed a switchable RNA expression platform (RNA handcuff) enabling selective therapeutic transgene expression triggered by endogenous mRNA. Validated in a mouse melanoma model to demonstrate selective 
+          expression of the pore-forming protein α-hemolysin in tumor cells, triggered by endogenous PD-L1 mRNA, sensitizing tumors cells to low-dose doxorubicin. Co-inventor on related patent application.
+        - Assisted in the development a sequencing-free, nanoneedle-array device (Spectrum-FISH) for spatial profiling of mRNA, miRNA, and m6A-modified RNA in fresh tissues, enabling low-cost multi-omics analysis.
         - Submitted a patent for a high speed, quantitative COVID mRNA detection method. Founded a start up company and secured start up funding from 
           [HKTECH 300](https://www.cityu.edu.hk/hktech300/start-ups/seed-fund-teams/electro-ohmics) (100 000 HKD) and HKSTP IDEATION (100 000 HKD).
-        - Contributed to biotechology projects related to spatial transcriptomics, siRNA delivery, and electrophysiology.
   - role: Novo Nordisk – Oxford Postdoctoral Fellow
     time: 2019 - 2021
     company: University of Oxford, UK
@@ -222,7 +223,7 @@ publications:
   - title: RNA Handcuffs for Precision Combinatory Cancer Therapy.
     # link: https://doi.org/10.1007/s00125-014-3368-8
     authors: <mark>Yan-Do R*</mark>, Chamberlin M*, Su F, Lei L, Li CY, Xiong CX, He XD , Zhao X, Qu J, Huang LF, Kuang Y, Arkin IT, Yang Y, Shi P. 
-    conference: <u>Nature Biotechnology</u> under review.
+    conference: <u>Nature Communications</u> under review.
 
   - title: Sequencing-free Tissue-wide Spatial Profiling of Post-transcriptional Regulations. 
     link: https://doi.org/10.1038/s41551-026-01745-0
